@@ -14,7 +14,7 @@ Flow: spin the wheel (1 spin per day per geo, saved in localStorage before the a
 - `geos.<geo>.tgUrl` - group invite link (LT Lucky Guru, LV Lucky Latvia, ES Suerte Guru)
 - `segments` - wheel cells clockwise from the pointer. `weight: 0` = the snowflake cells never win (every spin wins a bonus). Set them back to 10 to bring back "no luck" spins (the lose window texts are in `t`).
 - `code` is the already-masked code shown in the win window
-- `PIXEL_IDS` - Meta Pixel ID 2436173403503119 is set. PageView on load, Lead on a CTA click. dataLayer events: win, cta_click.
+- `PIXEL_IDS` - Meta Pixel IDs 2436173403503119 and 2056998484964106 are set. PageView on load, Lead on a CTA click. dataLayer events: win, cta_click.
 
 ## Run
 `node server.js` -> http://localhost:3000/lt
