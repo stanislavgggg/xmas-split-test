@@ -3,11 +3,11 @@
 Christmas fortune-wheel landing for the LT / LV / ES Telegram groups (remix of `stanislavgggg/frtnwhls`, which stays untouched).
 A single file `index.html` + dependency-free `server.js` (`/health`, everything else serves index.html). Listens on `$PORT`.
 
-Flow: spin the wheel (1 spin per day per geo, saved in localStorage before the animation) -> win window: the bonus + "it's waiting in our Telegram group" -> one CTA button that opens the group. No casino links and no full promo codes on the page (codes are masked, the full code lives in the group), same scheme as the Christmas landings (lucky-latvia-xmas / lucky-lithuania-xmas).
+Flow: each visitor gets 2 spins per day per geo (spin count saved in localStorage before the animation). Spin 1 ALWAYS stops on a snowflake sector -> short "almost, one more try" window with a "Spin again" button. Spin 2 ALWAYS wins a bonus -> win window: the bonus + "it's waiting in our Telegram group" -> one CTA button that opens the group. No casino links and no full promo codes on the page (codes are masked, the full code lives in the group), same scheme as the Christmas landings (lucky-latvia-xmas / lucky-lithuania-xmas).
 
 ## URLs
 - `/lt`, `/lv`, `/es` (fallback `#lt`, `#lv`, `#es`); with no geo, LT opens.
-- Test mode: `#lt-test`, `#lv-test`, `#es-test` removes the 1-spin-per-day limit.
+- Test mode: `#lt-test`, `#lv-test`, `#es-test` does not read or write the saved state, so every test load starts at spin 1 (lose) then spin 2 (win).
 
 ## Edit
 `CONFIG` at the top of the `<script>` in index.html:
